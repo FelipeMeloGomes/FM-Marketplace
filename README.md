@@ -7,6 +7,7 @@ O **FM Marketplace** é um projeto de **marketplace de eletrônicos** desenvolvi
 ## 🛠️ Tecnologias Utilizadas
 
 
+
 | Tecnologia                                      | Descrição                                                             |
 | ----------------------------------------------- | --------------------------------------------------------------------- |
 | [Next.js](https://nextjs.org/)                  | Framework baseado em React para desenvolvimento web com SSR e SSG.    |
